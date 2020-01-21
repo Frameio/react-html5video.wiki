@@ -1,1 +1,1 @@
-Welcome to the react-html5video wiki! __BY: MOHAMMED ISRAIL__
+Welcome to the react-html5video wiki!
